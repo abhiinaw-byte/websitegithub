@@ -1,0 +1,275 @@
+
+
+:root {
+  --porcelain: #fdfcf9;
+  --emerald-950: #022c22;
+  --emerald-900: #064e3b;
+  --emerald-700: #047857;
+  --gold-light: #f6e6b4;
+  --gold-mid: #d4af37;
+  --ink: #0f2922;
+  --muted: #526861;
+  --ease: cubic-bezier(0.77, 0, 0.175, 1);
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: var(--ink);
+    background: var(--porcelain);
+}
+
+/* ==============================
+   HEADER
+================================ */
+
+.header {
+    width: 100%;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--emerald-950);
+}
+
+.logo {
+    text-decoration: none;
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--porcelain);
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: var(--gold-mid);
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: var(--porcelain);
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    color: var(--gold-mid);
+}
+
+.navbar .nav-btn {
+    padding: 11px 22px;
+    border: 1px solid var(--gold-mid);
+    border-radius: 8px;
+    color: var(--gold-light);
+}
+
+.navbar .nav-btn:hover {
+    background: var(--gold-mid);
+    color: var(--emerald-950);
+}
+
+
+
+
+.hero-content {
+    max-width: 650px;
+}
+
+.tagline {
+    color: var(--gold-mid);
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero-content h3 {
+    color: var(--gold-light);
+    font-size: 17px;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.hero-content h1 {
+    color: var(--porcelain);
+    font-size: clamp(38px, 5vw, 65px);
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 span {
+    color: var(--gold-mid);
+}
+
+.hero-description {
+    color: #e5e7e5;
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+/* ==============================
+   HERO BUTTONS
+================================ */
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.btn-primary {
+    display: inline-block;
+    padding: 14px 24px;
+    text-decoration: none;
+    background: var(--gold-mid);
+    color: var(--emerald-950);
+    font-size: 14px;
+    font-weight: 700;
+    border: 1px solid var(--gold-mid);
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background: transparent;
+    color: var(--gold-light);
+    transform: translateY(-3px);
+}
+
+/* ==============================
+   FOOTER
+================================ */
+
+.footer {
+    padding: 35px 8%;
+    text-align: center;
+    background: var(--emerald-950);
+    color: var(--porcelain);
+}
+
+.footer-logo {
+    font-size: 25px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.footer-logo span {
+    color: var(--gold-mid);
+}
+
+.footer p {
+    color: #cbd5d1;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 22px 0;
+}
+
+.footer-links a {
+    color: var(--porcelain);
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: var(--gold-mid);
+}
+
+.footer .copyright {
+    margin-top: 20px;
+    margin-bottom: 0;
+    font-size: 12px;
+    color: #9caeaa;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 768px) {
+
+    .header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .navbar {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 75vh;
+        padding: 60px 7%;
+        background-position: center;
+    }
+
+    .hero-content h1 {
+        font-size: 40px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .navbar a {
+        font-size: 12px;
+    }
+
+    .hero-content h1 {
+        font-size: 34px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+}
+
+
+.hero {
+    min-height: 85vh;
+    width: 100%;
+
+    background-image:
+        linear-gradient(
+            rgba(0, 6, 5, 0.65),
+            rgba(0, 0, 0, 0.65)
+        ),
+        url("/home.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    padding: 70px 8%;
+}
