@@ -1,5 +1,5 @@
 *{
-    background-color: #418e79;
+    background-color: #28613f;
     ;
 }
 
@@ -158,23 +158,7 @@ body {
    HERO BACKGROUND
 ========================= */
 
-.hero {
-    min-height: 680px;
-    position: relative;
-    display: flex;
-    align-items: center;
-    padding: 80px 7%;
 
-    background:
-        linear-gradient(
-            rgba(17,20,17,0.72),
-            rgba(17,20,17,0.72)
-        ),
-        url("/widthgym.jpg");
-
-    background-size: cover;
-    background-position: center;
-}
 
 .hero-content {
     max-width: 650px;
@@ -628,11 +612,12 @@ body {
     }
 
     .about-image {
-        width: 100%;
+        width: 200%;
     }
 
     .about-image img {
         height: 300px;
+        width: 200%;
     }
 
     .about-content h2 {
